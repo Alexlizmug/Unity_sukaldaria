@@ -1,0 +1,13 @@
+SOINUA GEHITUTA PRODUKTUAK HARTZEAN
+
+- Produktu ona hartzean: good.wav soinua
+- Produktu txarra hartzean: bad.wav soinua
+- Soinua TalkaKudeatzailea.cs script-ean gehituta dago.
+
+Botoiak:
+BERDEA = T / 1
+HORIA = G / 4
+URDINA = Y / 2
+GORRIA = H / 5
+TXURIA GORA = U / 3
+TXURIA BEHERA = J / 6
